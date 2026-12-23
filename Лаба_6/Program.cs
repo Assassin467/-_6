@@ -12,7 +12,7 @@ namespace Лаба_6
             while (isRunning)
             {
                 ShowMenu();
-                Console.Write("Команда: ");
+                Console.Write("Выбор: ");
 
                 if (!int.TryParse(Console.ReadLine(), out int command))
                 {
