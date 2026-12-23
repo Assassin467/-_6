@@ -3,13 +3,10 @@
     internal class Gazprombank : IBankService
     {
         private const double Commission = 0.015;
-
-        public string Name
+        public string Name { get; set; }
+        public Gazprombank()
         {
-            get
-            {
-                return "Газпромбанк";
-            }
+            Name = "Газпромбанк";
         }
         /// <summary>
         /// Реализует стратегию расчёта зарплаты с комиссией Газпромбанка в размере 1.5%

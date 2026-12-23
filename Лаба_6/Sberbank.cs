@@ -3,13 +3,10 @@
     internal class Sberbank : IBankService
     {
         private const double Commission = 0.01;
-
-        public string Name
+        public string Name { get; set; }
+        public Sberbank()
         {
-            get
-            {
-                return "Сбербанк";
-            }
+            Name = "Сбербанк";
         }
         /// <summary>
         /// Реализует стратегию расчёта зарплаты с комиссией Сбербанка в размере 1%
